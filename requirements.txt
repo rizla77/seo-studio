@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+jinja2
+pydantic<3
+requests
+python-multipart
+beautifulsoup4
+bleach
+redis
+rq
