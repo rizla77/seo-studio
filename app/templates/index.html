@@ -1,0 +1,79 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>SEO Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <div class="max-w-5xl mx-auto p-6">
+    <header class="mb-8">
+      <h1 class="text-3xl font-bold">SEO Studio</h1>
+      <p class="text-slate-600">Visually appealing tools to build content that ranks — quickly and ethically.</p>
+    </header>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Topical Authority -->
+      <div class="bg-white rounded-2xl shadow p-5">
+        <h2 class="text-xl font-semibold mb-2">Topical Authority Engine</h2>
+        <p class="text-sm text-slate-600 mb-4">Generate a pillar + cluster pages with internal links.</p>
+        <form method="post" action="/generate/topical" class="space-y-3">
+          <input name="topic" placeholder="Seed topic (e.g., budget meal planning)" class="w-full border p-2 rounded"/>
+          <input name="product" placeholder="Product/Offer name" class="w-full border p-2 rounded"/>
+          <input name="affiliate" placeholder="Affiliate URL" class="w-full border p-2 rounded"/>
+          <input name="keywords" placeholder="Keywords (comma-separated)" class="w-full border p-2 rounded"/>
+          <div class="flex gap-3">
+            <input name="pages" type="number" value="8" class="w-24 border p-2 rounded"/>
+            <select name="theme" class="border p-2 rounded"><option>clean</option><option>magazine</option><option>product</option></select>
+          </div>
+          <button class="px-4 py-2 rounded-xl bg-black text-white">Generate</button>
+        </form>
+      </div>
+
+      <!-- Comparison Hub -->
+      <div class="bg-white rounded-2xl shadow p-5">
+        <h2 class="text-xl font-semibold mb-2">Comparison Hub Builder</h2>
+        <p class="text-sm text-slate-600 mb-4">Create “X vs Y vs Z” pages with tables & verdicts.</p>
+        <form method="post" action="/generate/comparison" class="space-y-3">
+          <input name="niche" placeholder="Niche (e.g., meal planners)" class="w-full border p-2 rounded"/>
+          <input name="products" placeholder="Products (comma-separated, 2–6)" class="w-full border p-2 rounded"/>
+          <input name="affiliate" placeholder="Default affiliate URL (optional)" class="w-full border p-2 rounded"/>
+          <select name="theme" class="border p-2 rounded"><option>clean</option><option>magazine</option><option>product</option></select>
+          <button class="px-4 py-2 rounded-xl bg-black text-white">Generate</button>
+        </form>
+      </div>
+
+      <!-- Review Schema Booster -->
+      <div class="bg-white rounded-2xl shadow p-5">
+        <h2 class="text-xl font-semibold mb-2">Review Schema Booster</h2>
+        <p class="text-sm text-slate-600 mb-4">Review pages with Product/Review/FAQ schema.</p>
+        <form method="post" action="/generate/review" class="space-y-3">
+          <input name="product" placeholder="Product name" class="w-full border p-2 rounded"/>
+          <input name="niche" placeholder="Niche (e.g., budget planners)" class="w-full border p-2 rounded"/>
+          <input name="affiliate" placeholder="Affiliate URL" class="w-full border p-2 rounded"/>
+          <select name="theme" class="border p-2 rounded"><option>clean</option><option>magazine</option><option>product</option></select>
+          <button class="px-4 py-2 rounded-xl bg-black text-white">Generate</button>
+        </form>
+      </div>
+
+      <!-- Local Service Pages -->
+      <div class="bg-white rounded-2xl shadow p-5">
+        <h2 class="text-xl font-semibold mb-2">Local Service Pages</h2>
+        <p class="text-sm text-slate-600 mb-4">Generate service×city pages with unique intros & FAQs.</p>
+        <form method="post" action="/generate/local" class="space-y-3">
+          <input name="business" placeholder="Business name" class="w-full border p-2 rounded"/>
+          <input name="services" placeholder="Services (comma-separated)" class="w-full border p-2 rounded"/>
+          <input name="cities" placeholder="Cities/Areas (comma-separated)" class="w-full border p-2 rounded"/>
+          <input name="affiliate" placeholder="(Optional) Offer or booking URL" class="w-full border p-2 rounded"/>
+          <select name="theme" class="border p-2 rounded"><option>clean</option><option>magazine</option><option>product</option></select>
+          <button class="px-4 py-2 rounded-xl bg-black text-white">Generate</button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="mt-10 text-sm text-slate-500">© SEO Studio — designed for helpful, honest, and human content.</footer>
+  </div>
+</body>
+</html>

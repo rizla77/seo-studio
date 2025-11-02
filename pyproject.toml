@@ -1,0 +1,17 @@
+
+[project]
+name = "seo-studio"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "jinja2",
+  "pydantic>=1.10,<3",
+  "requests",
+  "python-multipart",
+  "beautifulsoup4",
+  "bleach",
+  "redis",
+  "rq"
+]

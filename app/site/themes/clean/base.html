@@ -1,0 +1,12 @@
+
+<!doctype html><html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>{{ brand }} — {{ tagline }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 clean">
+  <header class="bg-white border-b"><div class="max-w-5xl mx-auto p-4"><h1 class="text-2xl font-bold">{{ brand }}</h1><p class="text-slate-600">{{ tagline }}</p></div></header>
+  <main class="max-w-3xl mx-auto p-6">{% block content %}{% endblock %}</main>
+  <footer class="text-sm text-slate-500 text-center py-8">© {{ brand }}</footer>
+</body></html>
